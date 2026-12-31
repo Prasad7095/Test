@@ -1,1 +1,5 @@
-hi this is file a
+Content
+This Dataset is scraped from https://www.thenews.com.pk website. 
+It has news articles from 2015 till date related to business and sports.
+It Contains the Heading of the particular Article, Its content and its date.
+The content also contains the place from where the statement or Article was published.
